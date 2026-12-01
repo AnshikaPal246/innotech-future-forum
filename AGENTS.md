@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+Use the existing TanStack Start shell for page delivery, keep visual tokens in `src/styles.css`, and place dependency-free browser interactions in public JavaScript when native behavior is requested; this preserves the platform runtime while keeping interactions lightweight.
