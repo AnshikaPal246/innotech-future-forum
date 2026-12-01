@@ -29,7 +29,7 @@ const iconShapes: Record<string, ReactNode> = {
 function Icon({ name }: { name: string }) {
   return (
     <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-      {iconShapes[name] ?? iconShapes.sparkles}
+      {iconShapes[name] ?? iconShapes["sparkles"]}
     </svg>
   );
 }
@@ -97,7 +97,7 @@ export function Index() {
   useEffect(() => {
     const script = document.createElement("script");
     script.src = "/conference.js";
-    script.dataset.conferenceInteractions = "true";
+    script.dataset["conferenceInteractions"] = "true";
     script.defer = true;
     document.body.appendChild(script);
     return () => script.remove();
